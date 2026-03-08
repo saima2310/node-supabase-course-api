@@ -1,0 +1,13 @@
+node-supabase-course-api
+│
+├── server.js
+├── supabaseClient.js
+├── .env
+├── package.json
+│
+├── routes
+│   └── courses.js
+│
+└── middleware
+    ├── logger.js
+    └── validateEnrollment.js
